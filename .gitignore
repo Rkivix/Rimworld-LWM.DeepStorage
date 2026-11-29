@@ -1,9 +1,9 @@
 .vs/
-/DeepStorage/obj/
-/DeepStorage/bin/
+/Source/obj/
+/Source/bin/
 *.swp
 *~
-_Mod/*.zip
+*.zip
 
 
 ## Ignore Visual Studio temporary files, build results, and
@@ -264,3 +264,4 @@ __pycache__/
 *.pyc
 
 
+*.user
