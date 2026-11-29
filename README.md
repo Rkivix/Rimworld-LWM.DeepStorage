@@ -23,8 +23,8 @@ Pallets, clothing racks, food storage trays, etc.  You can also write your own &
 Release builds write to `<version>/Assemblies`. Requires the .NET 10 SDK.
 
 ```
-dotnet build Source -c Release -p:RimWorldVersion=1.6
-dotnet build Source -c Release -p:RimWorldVersion=1.7
+dotnet build Source/LWM.DeepStorage.csproj -c Release -p:RimWorldVersion=1.6
+dotnet build Source/LWM.DeepStorage.csproj -c Release -p:RimWorldVersion=1.7
 ```
 
 ## Deep Storage Units
