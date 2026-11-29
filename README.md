@@ -14,18 +14,18 @@ This mod will be updating as I tweak items and fix bugs, but I wanted to make it
 Pallets, clothing racks, food storage trays, etc.  You can also write your own &lt;ThingDef&gt;s if you don't like what I've done.
 
 ## Requirements
- * HugsLib (load it first, as usual) https://steamcommunity.com/sharedfiles/filedetails/?id=818773962 or on github, etc
+ * Harmony https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077
 
 ## Installation
- * Put the LWM.DeepStorage folder (under _Mod) inside your game's Mod/ folder.  Update often?
- 
-## Note on Building the Project Yourself
-The build project is designed for use on Linux in my personal laptop.  If you want to build the project yourself, you will need to - at a minumum:
- 1. Ensure the Requirements/References point to your correct locations for the RimWorld Assembly-CSharp and UnityEngine dlls.
- 2. Ensure the nupkg requirement for HugsLib is working
- 3. Change the Custom Commands for your system.
- * I am using monodevelop 7.7 and msbuild on the Debian-based SolydX flavour of Linux.
- * All of these details are located in the .csproj file, or you can use monodevelop's UI to change these settings.
+ * This repository is the mod folder: clone it into your game's Mods/ folder.
+
+## Building
+Release builds write to `<version>/Assemblies`. Requires the .NET 10 SDK.
+
+```
+dotnet build Source -c Release -p:RimWorldVersion=1.6
+dotnet build Source -c Release -p:RimWorldVersion=1.7
+```
 
 ## Deep Storage Units
  * Big Shelf - a shelf with enough space to store two items per cell
